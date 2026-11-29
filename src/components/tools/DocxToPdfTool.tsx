@@ -117,14 +117,22 @@ export function DocxToPdfTool() {
             e.preventDefault();
             if (e.dataTransfer.files?.[0]) handleDocxUpload(e.dataTransfer.files[0]);
           }}
-          className="group flex flex-col items-center justify-center gap-3 rounded-xl border border-dashed border-[#374151] hover:border-blue-500/80 bg-[#111827]/80 hover:bg-[#111827] p-8 transition-all cursor-pointer shadow-md"
+          className="group flex flex-col items-center justify-center gap-5 rounded-xl border border-dashed border-[#374151] hover:border-blue-500/80 bg-[#111827]/80 hover:bg-[#111827] px-6 py-8 sm:p-10 transition-all cursor-pointer shadow-md text-center"
         >
           <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-500/10 text-blue-400 group-hover:scale-105 transition-transform">
             <UploadCloud className="h-6 w-6" />
           </div>
-          <div className="text-center">
-            <p className="text-xs font-semibold text-white">Drop Word document (.docx) here or choose file</p>
-            <p className="text-[11px] text-[#9CA3AF] mt-0.5">Converts formatted Word document into crisp PDF pages</p>
+          <div className="space-y-1.5 max-w-sm">
+            <h2 className="text-base sm:text-lg font-bold tracking-tight text-white">Word to PDF</h2>
+            <p className="text-xs text-[#9CA3AF] leading-relaxed">
+              Convert Word documents into clean, paginated PDF files.
+            </p>
+          </div>
+          <div className="flex flex-col items-center gap-2 pt-1">
+            <span className="inline-flex items-center justify-center rounded-lg border border-[#374151] bg-[#1F2937]/80 px-4 py-2 text-xs font-semibold text-white group-hover:border-blue-500/60 group-hover:bg-[#1F2937] transition-colors">
+              Choose Word file
+            </span>
+            <p className="text-[11px] text-[#9CA3AF]/80">or drag &amp; drop a .docx or .doc file here</p>
           </div>
         </div>
       )}

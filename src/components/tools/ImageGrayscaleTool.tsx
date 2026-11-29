@@ -194,14 +194,22 @@ export function ImageGrayscaleTool({ initialFiles }: { initialFiles?: File[] | n
             e.preventDefault();
             handleAddFiles(e.dataTransfer.files);
           }}
-          className="group flex flex-col items-center justify-center gap-3 rounded-xl border border-dashed border-[#374151] hover:border-slate-400/80 bg-[#111827]/80 hover:bg-[#111827] p-8 transition-all cursor-pointer shadow-md"
+          className="group flex flex-col items-center justify-center gap-5 rounded-xl border border-dashed border-[#374151] hover:border-slate-400/80 bg-[#111827]/80 hover:bg-[#111827] px-6 py-8 sm:p-10 transition-all cursor-pointer shadow-md text-center"
         >
           <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-slate-500/10 text-slate-300 group-hover:scale-105 transition-transform">
             <UploadCloud className="h-6 w-6" />
           </div>
-          <div className="text-center">
-            <p className="text-xs font-semibold text-white">Drop images here or choose files</p>
-            <p className="text-[11px] text-[#9CA3AF] mt-0.5">Convert photos to smooth grayscale, monochrome, or sepia</p>
+          <div className="space-y-1.5 max-w-sm">
+            <h2 className="text-base sm:text-lg font-bold tracking-tight text-white">Grayscale Image</h2>
+            <p className="text-xs text-[#9CA3AF] leading-relaxed">
+              Convert color photos to clean grayscale, monochrome, or sepia.
+            </p>
+          </div>
+          <div className="flex flex-col items-center gap-2 pt-1">
+            <span className="inline-flex items-center justify-center rounded-lg border border-[#374151] bg-[#1F2937]/80 px-4 py-2 text-xs font-semibold text-white group-hover:border-slate-400/60 group-hover:bg-[#1F2937] transition-colors">
+              Choose images
+            </span>
+            <p className="text-[11px] text-[#9CA3AF]/80">or drag &amp; drop JPG, PNG, or WebP files here</p>
           </div>
         </div>
       )}

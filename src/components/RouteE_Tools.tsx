@@ -511,10 +511,11 @@ export default function RouteE_Tools({
                     setSubPage('hub');
                     if (onClearInitialFiles) onClearInitialFiles();
                   }}
-                  className="flex items-center gap-2 rounded-xl border border-[#1F2937] bg-[#111827] px-3 py-1.5 text-xs font-semibold text-[#D1D5DB] hover:bg-[#1F2937] hover:text-white transition-all cursor-pointer"
+                  aria-label="Back to Tools"
+                  title="Back to Tools"
+                  className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#1F2937] bg-[#111827] text-[#D1D5DB] hover:bg-[#1F2937] hover:text-white transition-all active:scale-95 cursor-pointer"
                 >
-                  <ArrowLeft className="h-3.5 w-3.5" />
-                  <span>Back to Hub</span>
+                  <ArrowLeft className="h-4 w-4" />
                 </button>
               </div>
 
@@ -527,20 +528,7 @@ export default function RouteE_Tools({
               )}
             </div>
 
-            {/* Subpage Header Banner */}
-            {currentActiveTool && (
-              <div className="flex items-center gap-3 rounded-xl border border-[#1F2937] bg-[#111827]/80 p-3 sm:p-4 max-w-3xl mx-auto shadow-md">
-                <div className={`rounded-lg bg-gradient-to-br ${currentActiveTool.accentColor} p-2 ring-1 ring-white/10 shrink-0`}>
-                  {currentActiveTool.icon}
-                </div>
-                <div>
-                  <h2 className="text-sm sm:text-base font-bold text-white leading-snug">{currentActiveTool.title}</h2>
-                  <p className="text-[11px] sm:text-xs text-[#9CA3AF] leading-tight mt-0.5">
-                    {currentActiveTool.description}
-                  </p>
-                </div>
-              </div>
-            )}
+            {/* Tool Sub-Page Content */}
 
             {/* SUB-PAGE: MERGE PDF */}
             {subPage === 'merge-pdf' && <MergePdfTool initialFiles={initialFiles} />}
